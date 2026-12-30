@@ -16,6 +16,7 @@ I'm a software engineer at **NiCE**, working on backend, system integration and 
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [**AgentVerse**](https://github.com/Rezeq-Mdeagm/AgentVerse-3D-AI-Office) | A 3D office for your AI agents: walk up to Claude Code or Codex at a desk, talk, and give them work | TypeScript, React, Three.js, Node.js, PostgreSQL |
 | [**Boxwood**](https://github.com/Rezeq-Mdeagm/boxwood-chess) | Chess for phones and computers: eight computer levels, online play, puzzles, 2D and 3D boards. **[Play it](https://boxwood-chess.vercel.app)** | TypeScript, React, Three.js, Supabase |
 | [**Rizeq's marketplace**](https://github.com/Rezeq-Mdeagm/rizeq-marketplace) | Claude Code plugins: skills, agents and checks for web apps, Hebrew and Arabic interfaces, and testing | JavaScript, Node.js |
 | [**WhatsApp booking bot**](https://github.com/Rezeq-Mdeagm/whatsapp-booking-bot) | Book and cancel appointments in a chat, in Hebrew, Arabic, English or Russian | TypeScript, Supabase |
